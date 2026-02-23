@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Red Envelope Luck</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="card">
+      <header>
+        <div class="title">
+          <h1>Red Envelope Luck • อั่งเปาเสี่ยงโชค</h1>
+          <p>Open the envelope to reveal your lucky number</p>
+        </div>
+        <div class="badge" id="statusBadge">Ready</div>
+      </header>
+
+      <main>
+        <!-- STAGE 1: closed envelope -->
+        <section class="stage active" id="stageClosed" aria-live="polite">
+          <div class="media">
+            <!-- Replace with your closed-envelope GIF -->
+            <img id="closedImg" src="assets/envelope-closed.gif" alt="Closed red envelope (placeholder)" />
+          </div>
+
+          <div class="btnRow">
+            <button class="primary" id="openBtn">🧧 Open the Red Envelope / เปิดซองอั่งเปา</button>
+          </div>
+        </section>
+
+        <!-- STAGE 2: opening animation -->
+        <section class="stage" id="stageOpening" aria-live="polite">
+          <div class="media">
+            <!-- Replace with your opening-envelope GIF -->
+            <img id="openingImg" src="assets/envelope-opening.gif" alt="Opening red envelope animation (placeholder)" />
+          </div>
+
+          <p class="hint">Opening<span class="dots"></span></p>
+        </section>
+
+        <!-- STAGE 3: result -->
+        <section class="stage" id="stageResult" aria-live="polite">
+          <div class="media">
+            <!-- Luck image 1-10 -->
+            <img id="luckImg" src="assets/luck-1.gif" alt="Luck result (placeholder)" />
+          </div>
+
+          <div class="resultBox">
+            <h2 class="resultTitle" id="luckTitle">Lucky Number: 1</h2>
+            <p class="meaning" id="luckMeaning">Placeholder meaning text.</p>
+          </div>
+
+          <div class="btnRow">
+            <button class="primary" id="againBtn">🔁 Try Again / เล่นอีกครั้ง</button>
+            <button class="secondary" id="shareBtn" type="button">📋 Copy Result</button>
+          </div>
+
+          <p class="hint">Make by coppters</p>
+        </section>
+      </main>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
